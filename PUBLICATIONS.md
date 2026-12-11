@@ -42,6 +42,7 @@ Updated December 11, 2026. This index lists released preprints and research note
 | --- | --- | --- |
 | Finite Closure in Null-Cone Quantization of Gravity | 1.6 | [24618332](https://doi.org/10.5281/zenodo.24618332) |
 | Computationally Recoverable Grid Capability, Paper I: Certified Opportunity Assessment for Electrical Systems | 1.0 | [24622453](https://doi.org/10.5281/zenodo.24622453) |
+| The Limits of Scalar Capacity Allocation in Electrical Networks | 0.3 | [25081005](https://doi.org/10.5281/zenodo.25081005) |
 
 ## Related public materials
 
