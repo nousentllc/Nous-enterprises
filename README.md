@@ -1,2 +1,4 @@
 # Nous-enterprises
-Website 
+Website
+
+[Research publications and reproducibility links](PUBLICATIONS.md)
