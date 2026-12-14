@@ -6,18 +6,20 @@ Updated December 14, 2026. This index lists released preprints and research note
 
 | Publication | Edition | Public record |
 | --- | --- | --- |
-| Edge Search and Recovery after Certified Deletion: Sharp Bounds for a Shared Index | 0.4.1 | [25176827](https://doi.org/10.5281/zenodo.25176827) |
-| From Enumeration to Certification: Scalable Formal Verification of Finite Arithmetic Obstructions | 1.0 | [25079485](https://doi.org/10.5281/zenodo.25079485) |
-| Beyond Random Generation: Selection, Weighting, and Transport in Quadratic Character Obstructions | 1.0 | [25079487](https://doi.org/10.5281/zenodo.25079487) |
-| Tensor-Train Ranks of Ramified Gram-Fiber Densities | 1.2.1 | [25079610](https://doi.org/10.5281/zenodo.25079610) |
-| The Finite Proof and the Open Premise: From Dirichlet Nonvanishing to Verified Primality | v10 | [25166916](https://doi.org/10.5281/zenodo.25166916) |
+| Edge Search and Recovery after Certified Deletion: Sharp Bounds for a Shared Index | 0.4.1 | [25176827](https://doi.org/10.5281/zenodo.25176827) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.edge-search-certified-deletion) |
+| From Enumeration to Certification: Scalable Formal Verification of Finite Arithmetic Obstructions | 1.0 | [25079485](https://doi.org/10.5281/zenodo.25079485) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.formal-verification-arithmetic-obstructions) |
+| Beyond Random Generation: Selection, Weighting, and Transport in Quadratic Character Obstructions | 1.0 | [25079487](https://doi.org/10.5281/zenodo.25079487) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.quadratic-character-obstructions-transport) |
+| Tensor-Train Ranks of Ramified Gram-Fiber Densities | 1.2.1 | [25079610](https://doi.org/10.5281/zenodo.25079610) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.tensor-train-ramified-gram-fiber-densities) |
+| The Finite Proof and the Open Premise: From Dirichlet Nonvanishing to Verified Primality | v10 | [25166916](https://doi.org/10.5281/zenodo.25166916) · [alphaXiv v7](https://www.alphaxiv.org/abs/2612.finite-proof-open-premise-dirichlet-grh-consequences) |
 | Three Verifiable Corrections: Record Moduli for Bach and Huelsbergen's Generating Bound, the Floating-Point Miller Cutoff, and Binder Drift in Lean's Exporter | v2 | [24949053](https://doi.org/10.5281/zenodo.24949053) |
-| A Correction to Bach and Huelsbergen's Record Generating Bounds | 1.0.0 | [25071866](https://doi.org/10.5281/zenodo.25071866) |
-| Exact Integer Cutoffs in Deterministic Miller Primality Testing | 1.0.0 | [25071897](https://doi.org/10.5281/zenodo.25071897) |
-| Binder Annotation Fidelity in Lean's NDJSON Exporter: A Cross-Toolchain Evaluation | 1.0.0 | [25071983](https://doi.org/10.5281/zenodo.25071983) |
+| A Correction to Bach and Huelsbergen's Record Generating Bounds | 1.0.0 | [25071866](https://doi.org/10.5281/zenodo.25071866) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.record-generating-bounds-correction) |
+| Exact Integer Cutoffs in Deterministic Miller Primality Testing | 1.0.0 | [25071897](https://doi.org/10.5281/zenodo.25071897) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.miller-primality-exact-cutoffs) |
+| Binder Annotation Fidelity in Lean's NDJSON Exporter: A Cross-Toolchain Evaluation | 1.0.0 | [25071983](https://doi.org/10.5281/zenodo.25071983) · [alphaXiv v1](https://www.alphaxiv.org/abs/2612.lean-ndjson-binder-fidelity) |
 | Exact dyadic densities for a ramified Gram fiber | 1.1 | [24621678](https://doi.org/10.5281/zenodo.24621678) |
 | An Audit of the Lean Formalization of VP ≠ VNP over Every Field: Statement Correspondence, Reproducibility, and Proof Reconstruction | 1.1 | [24572841](https://doi.org/10.5281/zenodo.24572841) |
 | ARCF-Prover: Certificate-Guided Equational Search | 0.9.35 | [24619439](https://doi.org/10.5281/zenodo.24619439) |
+
+On December 14, 2026, the eight alphaXiv PDFs linked above matched the corresponding Zenodo releases byte for byte. The monograph’s seventh alphaXiv upload is the 202-page v10 edition. The three focused corrections supersede the corresponding sections of *Three Verifiable Corrections*.
 
 For a citation that follows future editions, use the family DOI for [The Finite Proof and the Open Premise](https://doi.org/10.5281/zenodo.24862573) or [Edge Search and Recovery after Certified Deletion](https://doi.org/10.5281/zenodo.25176826). The [192-page v9 monograph](https://doi.org/10.5281/zenodo.25104682) remains available for earlier citations.
 
