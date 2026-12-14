@@ -1,6 +1,6 @@
 # Nous Enterprises publications
 
-Updated December 11, 2026. This index lists released preprints and research notes with their version DOI. Each Zenodo record lists the files distributed with that edition. The papers and their supplements can differ in license, so consult the record and package notices.
+Updated December 13, 2026. This index lists released preprints and research notes with their version DOI. Each Zenodo record lists the files distributed with that edition. The papers and their supplements can differ in license, so consult the record and package notices.
 
 ## Mathematics and formal verification
 
@@ -9,7 +9,7 @@ Updated December 11, 2026. This index lists released preprints and research note
 | From Enumeration to Certification: Scalable Formal Verification of Finite Arithmetic Obstructions | 1.0 | [25079485](https://doi.org/10.5281/zenodo.25079485) |
 | Beyond Random Generation: Selection, Weighting, and Transport in Quadratic Character Obstructions | 1.0 | [25079487](https://doi.org/10.5281/zenodo.25079487) |
 | Tensor-Train Ranks of Ramified Gram-Fiber Densities | 1.2.1 | [25079610](https://doi.org/10.5281/zenodo.25079610) |
-| The Finite Proof and the Open Premise: A Connected Study of the Dirichlet GRH Consequence Experiments | v7 | [24949703](https://doi.org/10.5281/zenodo.24949703) |
+| The Finite Proof and the Open Premise: A Connected Study of the Dirichlet GRH Consequence Experiments | v9 | [25104682](https://doi.org/10.5281/zenodo.25104682) |
 | Three Verifiable Corrections: Record Moduli for Bach and Huelsbergen's Generating Bound, the Floating-Point Miller Cutoff, and Binder Drift in Lean's Exporter | v2 | [24949053](https://doi.org/10.5281/zenodo.24949053) |
 | A Correction to Bach and Huelsbergen's Record Generating Bounds | 1.0.0 | [25071866](https://doi.org/10.5281/zenodo.25071866) |
 | Exact Integer Cutoffs in Deterministic Miller Primality Testing | 1.0.0 | [25071897](https://doi.org/10.5281/zenodo.25071897) |
