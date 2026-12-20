@@ -2,7 +2,7 @@
 
 Research in mathematical verification, memory and computational architecture, energy systems, and human–AI research methods.
 
-Start with the [publication index](PUBLICATIONS.md) for released editions and their permanent records. Each entry identifies a specific version; manuscript development and later verification work can continue separately in the research repositories.
+Start with the [publication index](PUBLICATIONS.md) for released editions and their permanent records. The December 20 catalog includes 34 works, with separate links to the three grid replication packages. Choose the edition you used when citing a result.
 
 ## Public research and reproducibility
 
