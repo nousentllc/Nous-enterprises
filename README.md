@@ -14,7 +14,7 @@ The [public catalog](PUBLICATIONS.md) lists 36 entries. Use the versioned record
 
 ### Verification and Lean coverage
 
-The [research library](https://nousentllc.github.io/Nous-enterprises/#publications) links individual editions. Lean coverage belongs to specific statements in those editions. A preprint listing supplies no additional verification.
+The [research library](https://nousentllc.github.io/Nous-enterprises/publications.html) links individual editions. Lean coverage belongs to specific statements in those editions. A preprint listing supplies no additional verification.
 
 ### Negative results and counterexamples
 
@@ -26,11 +26,11 @@ Do the forecast results transfer beyond four days and synthetic demand? Which re
 
 ### Versions and reproduction
 
-Follow the edition, then its proof or replication record. Count a mirrored preprint once. The [recent findings](https://nousentllc.github.io/Nous-enterprises/#findings) give the study context.
+Follow the edition, then its proof or replication record. Count a mirrored preprint once. The [recent findings](https://nousentllc.github.io/Nous-enterprises/findings.html) give the study context.
 
 Research in mathematical verification, memory and computational architecture, energy systems, and human–AI research methods.
 
-[Recent findings](https://nousentllc.github.io/Nous-enterprises/#findings) · [Search publications](https://nousentllc.github.io/Nous-enterprises/#publications) · [Citation and software index](PUBLICATIONS.md)
+[Meet Uriel](https://nousentllc.github.io/Nous-enterprises/uriel.html) · [About Nous](https://nousentllc.github.io/Nous-enterprises/about.html) · [Recent findings](https://nousentllc.github.io/Nous-enterprises/findings.html) · [Search publications](https://nousentllc.github.io/Nous-enterprises/publications.html) · [Citation and software index](PUBLICATIONS.md)
 
 The December 23, 2026 catalog has 36 entries, including 35 Zenodo editions, one alphaXiv-only entry and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
 

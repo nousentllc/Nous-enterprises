@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Nous Enterprises — independent research in mathematics, computation and energy systems."><title>Publications | Nous Enterprises</title><link rel="stylesheet" href="site.css"></head><body><header><a class="brand" href="index.html">NOUS ENTERPRISES</a><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="findings.html">Findings</a><a href="research.html">Research</a><a href="atlas.html">Atlas</a><a href="publications.html" aria-current="page">Publications</a><a href="open-science.html">Open Science</a><a href="about.html">About Nous</a><a href="uriel.html">Meet Uriel</a></nav></header>
+<main><section id="publications"><div class="eyebrow">Research library</div><h1>Publications</h1><p>Search by title, identifier, platform or finding. Earlier editions can share a record family. Linked versions may differ. Software links open replication packages.</p><div class="controls"><input id="query" type="search" aria-label="Search publications" placeholder="Search title, DOI, platform or finding"><select id="category" aria-label="Filter by discipline"><option value="">All disciplines</option></select><button type="button" id="reset">Reset</button></div><p id="count" class="muted" aria-live="polite"><noscript>Use the complete source index below to browse without JavaScript.</noscript></p><div id="papers"></div><p><a href="https://github.com/nousentllc/Nous-enterprises/blob/main/PUBLICATIONS.md">Complete source publication index →</a></p></section></main><footer><strong>NOUS ENTERPRISES</strong><p>Mathematics · Computation · Complex systems</p><a href="https://github.com/nousentllc/Nous-enterprises">Website source</a></footer><script>
+
+const notes = {
+  "25517445": "Source attribution can matter after withdrawal even when all current action values agree. With retrieval, none of 114 graphs improved by more than 0.25%.",
+  "25465200": "In the four-day inventory example with synthetic demand, one shared forecast tightened 55 of 72 regret bounds but changed at most five decisions at any common budget.",
+  "24621678": "For this six-square form, the parity of a target coefficient first separates the two densities at uniformizer depth 4k + 2.",
+  "24572841": "The proof audit distinguishes preserving weighted values from matching individual accepting runs. Independent correspondence review remains open.",
+  "25311445": "Even with the same winning pair, common credits across two regimes force at least 55.03 MWh of worst-case error in the constructed 14-bus example.",
+  "25311314": "In a modified 118-bus case, committing to one charging plan before learning which line fails raises minimum worst-case shortage from 5.68 to 39.24 MWh.",
+  "25311474": "None of 14 cheaper reference plans widened the funding gap. Two reserved-access designs did at other prices in an exploratory comparison."
+};
+const q = document.getElementById('query');
+const cat = document.getElementById('category');
+const out = document.getElementById('papers');
+const count = document.getElementById('count');
+const reset = document.getElementById('reset');
+const norm = s => s.toLowerCase().replace(/[–—‑]/g,'-').normalize('NFKC');
+let papers = [];
+function render() {
+  const words = norm(q.value).trim().split(/\s+/);
+  const filtered = papers.filter(p =>
+    (!cat.value || cat.value === p.category) && words.every(w => p.text.includes(w)));
+  out.replaceChildren();
+  count.textContent = filtered.length + ' of ' + papers.length + ' entries' +
+    (filtered.length ? '' : ' · Clear the search or change the discipline.');
+  for (const p of filtered) {
+    const el = document.createElement('article');
+    el.className = 'publication';
+    const meta = document.createElement('div');
+    meta.className = 'muted';
+    meta.textContent = p.category + ' · Edition ' + p.edition;
+    const h = document.createElement('h3');
+    h.textContent = p.title;
+    el.append(meta,h);
+    if (p.note) {
+      const summary = document.createElement('p');
+      summary.className = 'note';
+      summary.textContent = p.note;
+      el.append(summary);
+    }
+    for (const [label,url] of p.links) {
+      const a = document.createElement('a');
+      a.href = url;
+      a.textContent = url.startsWith('https://doi.org/') ? 'DOI ' + label : label;
+      el.append(a);
+    }
+    out.append(el);
+  }
+}
+function loadCatalog(md) {
+  let category = '';
+  const items = [];
+  for (const line of md.split(/\r?\n/)) {
+    if (line.startsWith('## ')) category = line.slice(3);
+    if (!line.startsWith('|') || !/(doi\.org\/10\.|hexagonmath\.org\/abs\/|alphaxiv\.org\/abs\/)/.test(line)) continue;
+    const parts = line.split('|').slice(1,-1).map(s => s.trim());
+    if (parts.length !== 3) throw Error('Unexpected publication row');
+    const [title,edition,refs] = parts;
+    const links = Array.from(refs.matchAll(/\[([^\]]+)\]\((https:\/\/[^)]+)\)/g), m => [m[1],m[2]]);
+    if (!links.length) throw Error('Missing publication link');
+    const note = notes[links[0][0]] || '';
+    const text = norm([title,edition,category,note,...links.flat()].join(' '));
+    items.push({title,edition,category,note,links,text});
+  }
+  if (!items.length) throw Error('Empty catalog');
+  papers = items;
+  for (const c of new Set(papers.map(p => p.category))) cat.append(new Option(c,c));
+  q.addEventListener('input',render);
+  cat.addEventListener('change',render);
+  reset.onclick = () => { q.value = ''; cat.value = ''; render(); q.focus(); };
+  render();
+}
+count.textContent = 'Loading publication index…';
+fetch('./PUBLICATIONS.md',{cache:'no-cache'})
+  .then(r => { if (!r.ok) throw Error('Unavailable'); return r.text(); })
+  .then(loadCatalog)
+  .catch(() => {
+    count.textContent = 'The publication index could not be loaded. Use the source publication index link below.';
+  });
+
+</script></body></html>
