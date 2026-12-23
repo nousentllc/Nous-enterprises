@@ -1,5 +1,33 @@
 # Nous Enterprises
 
+## Research guide
+
+Reviewed 23 December 2026 · [Source revision ea5658fe3](https://github.com/nousentllc/Nous-enterprises/tree/ea5658fe35e57892ef594b790301d2f8d44b0937)
+
+### Manuscript and publication
+
+The [public catalog](PUBLICATIONS.md) lists 36 entries. Use the versioned record for the work you cite and the separate software record when reproducing a calculation.
+
+### Findings and implications
+
+[The Morphogenesis of Memory](https://doi.org/10.5281/zenodo.25517445) asks what information must survive a later withdrawal. [Separating forecast laws](https://doi.org/10.5281/zenodo.25465200) shows how using different worst-case forecasts can change a planning bound.
+
+### Verification and Lean coverage
+
+The [research library](https://nousentllc.github.io/Nous-enterprises/#publications) links individual editions. Lean coverage belongs to specific statements in those editions. A preprint listing supplies no additional verification.
+
+### Negative results and counterexamples
+
+The memory retrieval experiment cleared its specified gain threshold on none of 114 graphs. Tighter forecast bounds in 55 of 72 cases do not establish as many changed decisions.
+
+### Open questions
+
+Do the forecast results transfer beyond four days and synthetic demand? Which retrieval interventions would change decisions after evidence withdrawal?
+
+### Versions and reproduction
+
+Follow the edition, then its proof or replication record. Count a mirrored preprint once. The [recent findings](https://nousentllc.github.io/Nous-enterprises/#findings) give the study context.
+
 Research in mathematical verification, memory and computational architecture, energy systems, and human–AI research methods.
 
 [Recent findings](https://nousentllc.github.io/Nous-enterprises/#findings) · [Search publications](https://nousentllc.github.io/Nous-enterprises/#publications) · [Citation and software index](PUBLICATIONS.md)
