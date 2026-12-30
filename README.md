@@ -2,13 +2,15 @@
 
 ## Research guide
 
-Reviewed 23 December 2026 · [Source revision ea5658fe3](https://github.com/nousentllc/Nous-enterprises/tree/ea5658fe35e57892ef594b790301d2f8d44b0937)
+Reviewed 30 December 2026 · [Transmission working paper](papers/Outage_Chronology_and_Transmission_Rankings_v1.0.pdf) · [Source revision ea5658fe3](https://github.com/nousentllc/Nous-enterprises/tree/ea5658fe35e57892ef594b790301d2f8d44b0937)
 
 ### Manuscript and publication
 
-The [public catalog](PUBLICATIONS.md) lists 36 entries. Use the versioned record for the work you cite and the separate software record when reproducing a calculation.
+The [public catalog](PUBLICATIONS.md) lists 37 entries. The new transmission study is a publicly available working paper. Use the versioned record for the work you cite and the separate software record when reproducing a calculation.
 
 ### Findings and implications
+
+[Which outage measurements settle a transmission upgrade ranking?](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-chronology) shows how seven changes in a block of 512 simulated outage histories can reverse a line choice under weekly foresight. An additional hourly mean settles the ranking on this sample.
 
 [The Morphogenesis of Memory](https://doi.org/10.5281/zenodo.25517445) asks what information must survive a later withdrawal. [Separating forecast laws](https://doi.org/10.5281/zenodo.25465200) shows how using different worst-case forecasts can change a planning bound.
 
@@ -22,7 +24,7 @@ The memory retrieval experiment cleared its specified gain threshold on none of 
 
 ### Open questions
 
-Do the forecast results transfer beyond four days and synthetic demand? Which retrieval interventions would change decisions after evidence withdrawal?
+Does the same outage measurement work on an independent weather year? Do the forecast results transfer beyond four days and synthetic demand? Which retrieval interventions would change decisions after evidence withdrawal?
 
 ### Versions and reproduction
 
@@ -32,9 +34,11 @@ Research in mathematical verification, memory and computational architecture, en
 
 [Meet Uriel](https://nousentllc.github.io/Nous-enterprises/uriel.html) · [About Nous](https://nousentllc.github.io/Nous-enterprises/about.html) · [Recent findings](https://nousentllc.github.io/Nous-enterprises/findings.html) · [Search publications](https://nousentllc.github.io/Nous-enterprises/publications.html) · [Citation and software index](PUBLICATIONS.md)
 
-The December 23, 2026 catalog has 36 entries, including 35 Zenodo editions, one alphaXiv-only entry and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
+The December 30, 2026 catalog has 37 entries, including 35 Zenodo editions, one alphaXiv-only entry, one Nous working paper and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
 
 ## New in December
+
+- [Outage chronology and transmission rankings](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Chronology_and_Transmission_Rankings_v1.0.pdf) compares two equal-cost line uprates in a 73-bus reliability model. [Study summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-chronology)
 
 - [The Morphogenesis of Memory](https://doi.org/10.5281/zenodo.25517445) shows how two histories that support the same decision today can require different decisions after a source withdrawal. The retrieval experiment found no gain above the specified threshold on any of 114 graphs.
 - [How Much Can Separating Forecast Laws Cost?](https://doi.org/10.5281/zenodo.25465200) asks what happens when two parts of the same decision use different worst-case forecasts. A shared forecast tightened 55 of 72 bounds in a four-day example with synthetic demand.
