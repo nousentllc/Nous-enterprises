@@ -1,5 +1,11 @@
 # Nous Enterprises
 
+**[When do outage records identify the better transmission upgrade?](https://nousentllc.github.io/Nous-enterprises/papers/Paper_II_v1.0.pdf)** · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii)
+
+Justin Candler · Paper II · Working paper v1.0 · December 31, 2026 · 68 pages
+
+A transmission upgrade helps when a shortage at one end of the line coincides with spare generation at the other. Can a weekly outage report tell a planner which of two lines will help more?
+
 **[Can a day of outage data identify the better transmission upgrade?](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Data_and_Upgrade_Choice_v1.0.pdf)** · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-day)
 
 Two outage distributions agree on every thermal unit’s status throughout the second day and on expected unserved energy for the existing grid. They still favor different transmission upgrades.
@@ -10,7 +16,7 @@ Reviewed 30 December 2026 · [Transmission working paper](papers/Outage_Chronolo
 
 ### Manuscript and publication
 
-The [public catalog](PUBLICATIONS.md) lists 38 entries. The new transmission study is a publicly available working paper. Use the versioned record for the work you cite and the separate software record when reproducing a calculation.
+The [public catalog](PUBLICATIONS.md) lists 39 entries. The new transmission study is a publicly available working paper. Use the versioned record for the work you cite and the separate software record when reproducing a calculation.
 
 ### Findings and implications
 
@@ -38,7 +44,7 @@ Research in mathematical verification, memory and computational architecture, en
 
 [Meet Uriel](https://nousentllc.github.io/Nous-enterprises/uriel.html) · [About Nous](https://nousentllc.github.io/Nous-enterprises/about.html) · [Recent findings](https://nousentllc.github.io/Nous-enterprises/findings.html) · [Search publications](https://nousentllc.github.io/Nous-enterprises/publications.html) · [Citation and software index](PUBLICATIONS.md)
 
-The December 30, 2026 catalog has 38 entries, including 35 Zenodo editions, one alphaXiv-only entry, two Nous working papers and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
+The December 31, 2026 catalog has 39 entries, including 35 Zenodo editions, one alphaXiv-only entry, three Nous working papers and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
 
 ## New in December
 

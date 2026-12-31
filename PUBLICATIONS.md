@@ -1,6 +1,6 @@
 # Nous Enterprises publications
 
-Updated December 30, 2026. This catalog lists 38 entries, including 35 Zenodo editions, one alphaXiv-only entry and two working papers hosted by Nous. [Read the latest findings](https://nousentllc.github.io/Nous-enterprises/#findings) or [search the catalog](https://nousentllc.github.io/Nous-enterprises/#publications). SymMem V2 Revisited and the comprehensive edition share a Zenodo family. For works with a Zenodo DOI, the edition column refers to the Zenodo deposit. Other platforms can carry different revisions. Software links identify separate reproduction packages. The three grid software packages accompany the first editions of their respective studies. Check each record for its license and verification scope.
+Updated December 31, 2026. This catalog lists 39 entries, including 35 Zenodo editions, one alphaXiv-only entry and three working papers hosted by Nous. [Read the latest findings](https://nousentllc.github.io/Nous-enterprises/#findings) or [search the catalog](https://nousentllc.github.io/Nous-enterprises/#publications). SymMem V2 Revisited and the comprehensive edition share a Zenodo family. For works with a Zenodo DOI, the edition column refers to the Zenodo deposit. Other platforms can carry different revisions. Software links identify separate reproduction packages. The three grid software packages accompany the first editions of their respective studies. Check each record for its license and verification scope.
 
 ## Mathematics and formal verification
 
@@ -49,6 +49,7 @@ For a citation that follows future editions, use the family DOI for [The Finite 
 
 | Publication | Edition | Public record |
 | --- | --- | --- |
+| When do outage records identify the better transmission upgrade? | Working paper 1.0 | [Paper II PDF](https://nousentllc.github.io/Nous-enterprises/papers/Paper_II_v1.0.pdf) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii) |
 | Can a day of outage data identify the better transmission upgrade? | Working paper 1.0 | [B22.7 PDF](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Data_and_Upgrade_Choice_v1.0.pdf) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-day) |
 | Which outage measurements settle a transmission upgrade ranking? | Working paper 1.0 | [B22.6 PDF](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Chronology_and_Transmission_Rankings_v1.0.pdf) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-chronology) |
 | The Limits of Scalar Accreditation in Joint Resource and Transmission Adequacy | Zenodo v2 | [25311445](https://doi.org/10.5281/zenodo.25311445) · [Earlier 0.5](https://zenodo.org/records/25310758) · [Hexagon](https://hexagonmath.org/abs/2612.03166v1) · [Software 0.5](https://zenodo.org/records/25310779) |
