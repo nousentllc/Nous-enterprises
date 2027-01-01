@@ -49,7 +49,7 @@ For a citation that follows future editions, use the family DOI for [The Finite 
 
 | Publication | Edition | Public record |
 | --- | --- | --- |
-| When do outage records identify the better transmission upgrade? | 1.1 | [10.5281/zenodo.25832356](https://doi.org/10.5281/zenodo.25832356) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii) |
+| When do outage records identify the better transmission upgrade? | 1.1 | [10.5281/zenodo.25832356](https://doi.org/10.5281/zenodo.25832356) · [Hexagon](https://hexagonmath.org/abs/2612.13252v1) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii) |
 | Can a day of outage data identify the better transmission upgrade? | Working paper 1.0 | [B22.7 PDF](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Data_and_Upgrade_Choice_v1.0.pdf) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-day) |
 | Which outage measurements settle a transmission upgrade ranking? | Working paper 1.0 | [B22.6 PDF](https://nousentllc.github.io/Nous-enterprises/papers/Outage_Chronology_and_Transmission_Rankings_v1.0.pdf) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-chronology) |
 | The Limits of Scalar Accreditation in Joint Resource and Transmission Adequacy | Zenodo v2 | [25311445](https://doi.org/10.5281/zenodo.25311445) · [Earlier 0.5](https://zenodo.org/records/25310758) · [Hexagon](https://hexagonmath.org/abs/2612.03166v1) · [Software 0.5](https://zenodo.org/records/25310779) |

@@ -1,6 +1,6 @@
 # Nous Enterprises
 
-**[When do outage records identify the better transmission upgrade?](https://zenodo.org/records/25832356/files/When-do-outage-records-identify-the-better-transmission-upgrade-v1.1.pdf)** · [DOI 10.5281/zenodo.25832356](https://doi.org/10.5281/zenodo.25832356) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii)
+**[When do outage records identify the better transmission upgrade?](https://zenodo.org/records/25832356/files/When-do-outage-records-identify-the-better-transmission-upgrade-v1.1.pdf)** · [DOI 10.5281/zenodo.25832356](https://doi.org/10.5281/zenodo.25832356) · [Hexagon](https://hexagonmath.org/abs/2612.13252v1) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii)
 
 Justin Candler · Working paper v1.1 · December 31, 2026 · 69 pages
 
@@ -44,7 +44,7 @@ Research in mathematical verification, memory and computational architecture, en
 
 [Meet Uriel](https://nousentllc.github.io/Nous-enterprises/uriel.html) · [About Nous](https://nousentllc.github.io/Nous-enterprises/about.html) · [Recent findings](https://nousentllc.github.io/Nous-enterprises/findings.html) · [Search publications](https://nousentllc.github.io/Nous-enterprises/publications.html) · [Citation and software index](PUBLICATIONS.md)
 
-The December 31, 2026 catalog has 39 entries, including 36 Zenodo editions, one alphaXiv-only entry, two Nous-only working papers and 16 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
+The December 31, 2026 catalog has 39 entries, including 36 Zenodo editions, one alphaXiv-only entry, two Nous-only working papers and 17 links to Hexagon preprints. Cite the edition you used. The VP–VNP audit and three grid studies also link to separate software records.
 
 ## New in December
 
