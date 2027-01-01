@@ -1,5 +1,11 @@
 # Nous Enterprises
 
+**[Can Incomplete Generator Outage Records Reverse Transmission Investment Decisions?](https://nousentllc.github.io/Nous-enterprises/findings.html#generator-outage-records)**
+
+[Read the PDF](https://nousentllc.github.io/Nous-enterprises/papers/generator-outage-records/OutageRecords.pdf) · [TeX, Lean and experiments (ZIP)](https://nousentllc.github.io/Nous-enterprises/papers/generator-outage-records/OutageRecords-Preprint.zip) · [Nous summary](https://nousentllc.github.io/Nous-enterprises/findings.html#generator-outage-records)
+
+On a synthetic 17-bus grid, two patterns of generator availability produce the same distribution of reports. Each favors a different upgrade by 1 MWh of expected unserved energy. In one pattern, the reports hide available generation on just 2/3977 of the probability mass (about 0.05%). Equalizing the line ratings removes this reversal. The example shows how network limits can magnify a reporting error. Whether this happens in Texas or California remains open. The study uses no operator event histories.
+
 **[When do outage records identify the better transmission upgrade?](https://zenodo.org/records/25832356/files/When-do-outage-records-identify-the-better-transmission-upgrade-v1.1.pdf)** · [DOI 10.5281/zenodo.25832356](https://doi.org/10.5281/zenodo.25832356) · [Hexagon](https://hexagonmath.org/abs/2612.13252v1) · [Summary](https://nousentllc.github.io/Nous-enterprises/findings.html#outage-paper-ii)
 
 Justin Candler · Working paper v1.1 · December 31, 2026 · 69 pages
